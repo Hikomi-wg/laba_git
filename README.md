@@ -1,1 +1,1 @@
-Кулинарная книга на TypeScriptbad feature
+Кулинарная книга на TypeScript (исправленная версия)
