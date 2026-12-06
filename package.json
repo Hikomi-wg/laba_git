@@ -1,0 +1,23 @@
+{
+  "name": "culinary-app",
+  "version": "1.0.0",
+  "description": "TypeScript-проект для интернет-магазина",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "api": "json-server --watch db.json --port 3001",
+    "serve": "npx serve ."
+  },
+
+  "devDependencies": {
+    "json-server": "^0.17.4",
+    "typescript": "^7.0.2"
+  },
+
+  "keywords": [],
+  "author": "Салихова Лена",
+  "license": "ISC",
+  "type": "commonjs"
+
+}
